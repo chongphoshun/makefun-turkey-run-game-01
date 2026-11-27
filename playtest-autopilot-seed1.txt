@@ -1,0 +1,75 @@
+--- full run, normal, seed 1 (autopilot, same inputs as a player) ---
+{
+  "phase": "escaped",
+  "distance": 1000,
+  "score": 10845,
+  "lives": 2,
+  "gap": 100,
+  "corn": 0,
+  "acorn": 6,
+  "pumpkin": 9,
+  "zone": "HUTAN & SUNGAI",
+  "best": 1000,
+  "diff": "normal",
+  "expectedScore": 10845,
+  "simSeconds": 27.2,
+  "recon": "OK"
+}
+--- full run, santai, seed 1 ---
+{
+  "phase": "escaped",
+  "distance": 1000,
+  "score": 10830,
+  "lives": 3,
+  "gap": 100,
+  "corn": 6,
+  "acorn": 2,
+  "pumpkin": 7,
+  "zone": "HUTAN & SUNGAI",
+  "best": 1000,
+  "diff": "santai",
+  "expectedScore": 10830,
+  "simSeconds": 29.6,
+  "recon": "OK"
+}
+--- full run, gila, seed 1 ---
+{
+  "phase": "caught",
+  "distance": 972,
+  "score": 10647,
+  "lives": 0,
+  "gap": 50,
+  "corn": 11,
+  "acorn": 0,
+  "pumpkin": 7,
+  "zone": "HUTAN & SUNGAI",
+  "best": 1000,
+  "diff": "gila",
+  "expectedScore": 10647,
+  "simSeconds": 22.5,
+  "recon": "OK"
+}
+--- full run, normal, seed 7 ---
+{
+  "phase": "caught",
+  "distance": 521,
+  "score": 5701,
+  "lives": 0,
+  "gap": 28,
+  "corn": 1,
+  "acorn": 4,
+  "pumpkin": 5,
+  "zone": "LADANG JAGUNG",
+  "best": 1000,
+  "diff": "normal",
+  "expectedScore": 5701,
+  "simSeconds": 15.9,
+  "recon": "OK"
+}
+--- 3-hit caught end ---
+before hits: {"phase":"play","distance":148,"score":1583,"lives":3,"gap":100,"corn":0,"acorn":0,"pumpkin":2,"zone":"HALAMAN KANDANG","best":1000,"diff":"normal","expectedScore":1583}
+after 1 hit: {"phase":"play","distance":148,"score":1583,"lives":2,"gap":66,"corn":0,"acorn":0,"pumpkin":2,"zone":"HALAMAN KANDANG","best":1000,"diff":"normal","expectedScore":1583}
+after 3 hits: {"phase":"caught","distance":148,"score":1583,"lives":0,"gap":-2,"corn":0,"acorn":0,"pumpkin":2,"zone":"HALAMAN KANDANG","best":1000,"diff":"normal","expectedScore":1583}
+phase caught? true
+--- difficulty actually changes speed ---
+santai speed0: 300 gila speed0: 390 diff keys: santai gila

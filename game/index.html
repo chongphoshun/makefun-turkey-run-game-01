@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — Thanksgiving Escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2b1d12; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #ffd98a; cursor: pointer; }
+  #note { color: #e8d9b0; text-align: center; font-size: 13px; padding: 8px 4px 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="note">Gobble Dash — kalkun kabur dari Thanksgiving. ↑ / Spasi lompat · Shift dash · P jeda · M suara. Static files, tanpa network.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
